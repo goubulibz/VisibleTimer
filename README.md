@@ -8,8 +8,8 @@
 
 **English** · [中文](#中文简介)
 
-[![Build](https://github.com/goubulibz/VisibleTimer/actions/workflows/build.yml/badge.svg)](https://github.com/goubulibz/VisibleTimer/actions/workflows/build.yml)
-[![Release](https://img.shields.io/github/v/release/goubulibz/VisibleTimer?sort=semver)](https://github.com/goubulibz/VisibleTimer/releases/latest)
+[![Build](https://github.com/goubulibz/VisibleTimer/actions/workflows/build.yml/badge.svg?branch=main)](https://github.com/goubulibz/VisibleTimer/actions/workflows/build.yml)
+[![Release](https://img.shields.io/github/v/tag/goubulibz/VisibleTimer?label=release&sort=semver)](https://github.com/goubulibz/VisibleTimer/releases/latest)
 [![License: MIT](https://img.shields.io/badge/License-MIT-black.svg)](LICENSE)
 [![Platform](https://img.shields.io/badge/macOS-14%2B-black?logo=apple)](#)
 
@@ -107,13 +107,12 @@ Scripts/
 ├── make-symbol-icons.swift  # render the footer glyphs used in this README
 └── make-dmg.sh         # package the DMG
 .github/workflows/      # CI build + tagged DMG release
-docs/                   # design boards, prototypes, screenshots
 images/                 # footer icon PNGs shown in this README
 ```
 
 ## Roadmap
 
-- [ ] Multi-event rings (see `docs/design-board.html` for the concept).
+- [ ] Multi-event rings.
 
 ## Contributing
 
@@ -159,4 +158,3 @@ Issues and PRs are welcome. Keep changes small and focused; the whole app is int
 | <img src="images/language.png" width="22" alt="语言"> | 界面语言**中文 / English** 切换 |
 | <img src="images/sound.png" width="22" alt="铃声"> | 提醒铃声——macOS 系统声音，或「**自定义铃声…**」选自己的音频文件 |
 | <img src="images/quit.png" width="22" alt="退出"> | 退出 |
-

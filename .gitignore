@@ -23,3 +23,6 @@ VisibleTimer/Mac/
 VisibleTimer/iOS/
 VisibleTimer/Watch/
 VisibleTimer/project.yml
+
+# Private local design artifacts (not published in the repo)
+docs/
