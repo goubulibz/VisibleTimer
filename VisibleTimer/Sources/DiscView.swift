@@ -141,7 +141,7 @@ struct DiscView: View {
     }
 
     private func point(_ center: CGPoint, radius: CGFloat, angle: Double) -> CGPoint {
-        let theta = angle * .pi / 180
+        let theta = CGFloat(angle) * .pi / 180
         return CGPoint(x: center.x + radius * cos(theta), y: center.y + radius * sin(theta))
     }
 
