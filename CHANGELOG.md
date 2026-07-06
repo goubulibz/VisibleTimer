@@ -3,7 +3,7 @@
 All notable changes to this project are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/).
 
-## [Unreleased]
+## [0.2.0] - 2026-07-06
 
 ### Added
 - macOS app icon (red pie disc on black), generated reproducibly via `Scripts/make-icon.py`.
