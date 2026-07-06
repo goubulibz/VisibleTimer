@@ -1,0 +1,17 @@
+name: Build
+
+# Sanity check: make sure the macOS app still compiles on every push / PR.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  build:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build VisibleTimer.app
+        run: ./VisibleTimer/build.sh

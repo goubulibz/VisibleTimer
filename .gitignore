@@ -1,0 +1,25 @@
+# macOS
+.DS_Store
+
+# Build output
+VisibleTimer/VisibleTimer.app/
+VisibleTimer/build/
+dist/
+*.dmg
+
+# Generated icon intermediates (AppIcon.icns is committed)
+VisibleTimer/Assets/AppIcon.iconset/
+
+# Xcode / xcodegen (project is generated from project.yml)
+*.xcodeproj/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+
+# Not part of the open-source macOS release (kept on disk, excluded from the repo).
+# The app is built by VisibleTimer/build.sh, which generates its own Info.plist,
+# so the Xcode/XcodeGen project spec and the iOS / Watch targets aren't published.
+VisibleTimer/Mac/
+VisibleTimer/iOS/
+VisibleTimer/Watch/
+VisibleTimer/project.yml
