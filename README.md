@@ -128,7 +128,7 @@ Issues and PRs are welcome. Keep changes small and focused; the whole app is int
 
 [English](#visible-timer) · **中文**
 
-**Visible Timer** 是一个为 ADHD 患者设计的 macOS 菜单栏可视化计时器开源项目：用一个不断缩小的红色圆盘直观地"看见"剩余时间，灵感来自经典的 Time Timer。为用户提供直观的时间流逝感受。
+**Visible Timer** 是一个为 ADHD 用户设计的 macOS 菜单栏可视化计时器开源项目：用一个不断缩小的红色圆盘直观地"看见"剩余时间，灵感来自经典的 Time Timer。为用户提供直观的时间流逝感受。
 
 让我们一起激发自己的无限可能。
 
